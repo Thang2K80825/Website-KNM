@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Thông Tin Nhóm</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header-logo">
+        <img src="logo.png" alt="Logo">
+    </div>
+
+    <!-- Thanh tab di chuyển lên trên -->
+    <div class="nav-bar top-nav">
+        <a href="index.html">Home</a>
+        <a href="team.html" class="active">Thông tin nhóm</a>
+        <a href="rules.html">Quy tắc</a>
+        <a href="design.html">Thiết kế</a>
+    </div>
+
+    <!-- Danh sách thành viên -->
+    <div class="team-grid">
+        <div class="member" onclick="openModal('An')">
+            <div class="avatar">A</div>
+            <h3>An</h3>
+        </div>
+        <div class="member" onclick="openModal('Thắng')">
+            <div class="avatar">T</div>
+            <h3>Thắng</h3>
+        </div>
+        <div class="member" onclick="openModal('Khánh')">
+            <div class="avatar">K</div>
+            <h3>Khánh</h3>
+        </div>
+        <div class="member" onclick="openModal('Mẫn')">
+            <div class="avatar">M</div>
+            <h3>Mẫn</h3>
+        </div>
+        <div class="member" onclick="openModal('Hiếu')">
+            <div class="avatar">H</div>
+            <h3>Hiếu</h3>
+        </div>
+        <div class="member" onclick="openModal('Trí')">
+            <div class="avatar">T</div>
+            <h3>Trí</h3>
+        </div>
+    </div>
+
+    <!-- Khung Popup (Modal) thông tin cập nhật sau -->
+    <div id="teamModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2 id="memberName" style="color: var(--primary-color);">Tên</h2>
+            <p id="memberInfo">Thông tin chi tiết sẽ được cập nhật sau...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+<body>
+    <!-- Thêm 3 con ma bay vào đây -->
+    <div class="floating-ghost ghost-1">👻</div>
+    <div class="floating-ghost ghost-2">👻</div>
+    <div class="floating-ghost ghost-3">👻</div>
+
+    <!-- Nội dung cũ của trang giữ nguyên bên dưới -->
+    ...
+</body>
+</html>

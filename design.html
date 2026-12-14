@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Thiết Kế Nhóm</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header-logo">
+        <img src="logo.png" alt="Logo">
+    </div>
+
+    <div class="nav-bar top-nav">
+        <a href="index.html">Home</a>
+        <a href="team.html">Thông tin nhóm</a>
+        <a href="rules.html">Quy tắc</a>
+        <a href="design.html" class="active">Thiết kế</a>
+    </div>
+
+    <!-- Hiển thị bản thiết kế -->
+    <div class="design-container">
+        <div class="design-item">
+            <h2>Logo Nhóm</h2>
+            <!-- THÊM onclick="openImageModal(this.src)" VÀO THẺ IMG -->
+            <img src="logo.png" alt="Thiết kế Logo" class="zoomable-image" onclick="openImageModal(this.src)">
+            <p><i>(Click vào ảnh để xem chi tiết)</i></p>
+        </div>
+        
+        <div class="design-item">
+            <h2>Dây Đeo Thẻ</h2>
+            <!-- THÊM onclick="openImageModal(this.src)" VÀO THẺ IMG -->
+            <img src="day.png" alt="Thiết kế Dây Đeo" class="zoomable-image" onclick="openImageModal(this.src)">
+            <p><i>(Click vào ảnh để xem chi tiết)</i></p>
+        </div>
+    </div>
+
+    <!-- KHUNG CHỨA ẢNH PHÓNG TO (Image Modal) -->
+    <div id="imageModal" class="img-modal" onclick="closeImageModal()">
+        <span class="img-close">&times;</span>
+        <img class="img-modal-content" id="expandedImg">
+    </div>
+
+    <!-- Đừng quên link tới script.js -->
+    <script src="script.js"></script>
+</body>
+<body>
+    <!-- Thêm 3 con ma bay vào đây -->
+    <div class="floating-ghost ghost-1">👻</div>
+    <div class="floating-ghost ghost-2">👻</div>
+    <div class="floating-ghost ghost-3">👻</div>
+
+    <!-- Nội dung cũ của trang giữ nguyên bên dưới -->
+    ...
+</body>
+</html>
