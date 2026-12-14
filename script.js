@@ -1,8 +1,8 @@
 // Dữ liệu tạm cho các thành viên (sẽ cập nhật khung thông tin đầy đủ sau)
 const teamData = {
-    'An': { fullName: 'Trần Lê An', role: 'Phụ trách kịch bản chính', detail: 'Đã hoàn thành mạch truyện chính, tình tiết phim.' },
+    'An': { fullName: 'Trần Lê An', role: 'Phụ trách kịch bản chính', detail: 'Đã hoàn thành mạch truyện chính, tình tiết phim, edit, sáng tác nhạc và quay video.' },
     'Thắng': { fullName: 'Nguyễn Thành Thắng', role: 'Thiết kế Poster', detail: 'Chịu trách nhiệm tìm hình ảnh chủ đạo và draft poster.' },
-    'Khánh': { fullName: 'Cao Ngọc Mỹ Khánh', role: 'Thư kí', detail: 'Sẽ cập nhật thêm thông tin công việc.' },
+    'Khánh': { fullName: 'Cao Ngọc Mỹ Khánh', role: 'Thư kí', detail: 'Làm dây đeo, kế hoạch nhóm, đóng phim nhân vật chính.' },
     'Mẫn': { fullName: 'Huỳnh Duy Mẫn', role: 'Thiết kế Logo & Dây đeo', detail: 'Sử dụng Photoshop/Canva để hoàn thiện bộ nhận diện.' },
     'Hiếu': { fullName: 'Lê Nguyễn Trọng Hiếu', role: 'Thiết kế Website', detail: 'Xây dựng cấu trúc, bố cục HTML/CSS cho trang web.' },
     'Trí': { fullName: 'Huỳnh Trọng Trí', role: 'Biên bản & Nội quy', detail: 'Chịu trách nhiệm lập hợp đồng nhóm và thư ký biên bản.' }
